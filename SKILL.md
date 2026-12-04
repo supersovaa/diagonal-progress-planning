@@ -10,6 +10,12 @@ When arranging stages, order partial results by their prerequisites. Apply cross
 - Each target’s owning workflow defines its completion boundary, local plans, and completion criteria.
 - `plan-driven-planning` governs plan boundaries, direct dependencies, authoritative records, durable states, and concurrency constraints.
 
+## 呼び出し経路
+
+| 大分類 | 詳細分類 |
+| --- | --- |
+| 計画 | 部分成果を段階的に完成させる計画を作る |
+
 ## Start from available results
 
 Read established results from current settled requirements/design and verified behavior on the relevant base branch; read pending results, direct dependencies, and completion targets from the repository's current planning state. Use completed plans as historical evidence when needed.
